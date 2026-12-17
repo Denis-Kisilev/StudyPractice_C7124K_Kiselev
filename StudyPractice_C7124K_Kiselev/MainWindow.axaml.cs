@@ -177,5 +177,9 @@ public partial class MainWindow : Window
         }
         catch { }
     }
-    private void MenuAbout_Click(object? sender, RoutedEventArgs e) { }
+    private async void MenuAbout_Click(object? sender, RoutedEventArgs e)
+    {
+        var aboutWin = new AboutWindow();
+        await aboutWin.ShowDialog(this);
+    }
 }
