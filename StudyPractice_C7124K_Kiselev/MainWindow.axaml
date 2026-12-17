@@ -4,7 +4,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         x:Class="StudyPractice_C7124K_Kiselev.MainWindow"
         Title="Характеристики судна"
-        Width="600" Height="560"
+        Width="600" Height="580"
         WindowStartupLocation="CenterScreen">
 
     <StackPanel Margin="20" Spacing="10">
@@ -26,8 +26,10 @@
 
         <CheckBox Name="CheckShowNorm" Content="Показать норму экипажа для класса" Margin="0,5,0,0"/>
 
-        <Button Name="CalculateButton" Content="Выполнить расчёт" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Margin="0,10,0,0"/>
+        <Button Name="CalculateButton" Content="Выполнить расчёт" Click="Calculate_Click" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Margin="0,10,0,0"/>
 
         <TextBlock Name="ResultText" Text="Результат отобразится здесь" FontSize="15" FontWeight="Bold" Foreground="Blue" Margin="0,10,0,0" TextWrapping="Wrap"/>
+
     </StackPanel>
+
 </Window>
