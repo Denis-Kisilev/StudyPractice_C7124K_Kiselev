@@ -104,4 +104,27 @@ public partial class MainWindow : Window
         ResultText.Foreground = Brushes.Red;
         ResultText.Text = $"Ошибка: {message}";
     }
+    private void MenuClear_Click(object? sender, RoutedEventArgs e)
+    {
+        InputName.Text = string.Empty;
+        InputTonnage.Text = string.Empty;
+        InputCrew.Text = string.Empty;
+        RadioTonnagePerCrew.IsChecked = true;
+        CheckShowNorm.IsChecked = false;
+        ResultText.Foreground = Brushes.Blue;
+        ResultText.Text = "Поля очищены. Введите новые данные.";
+    }
+
+    private void ToggleToolBar_Click(object? sender, RoutedEventArgs e)
+    {
+        ToolBarPanel.IsVisible = !ToolBarPanel.IsVisible;
+    }
+
+    private void MenuExit_Click(object? sender, RoutedEventArgs e)
+    {
+        Close();
+    }
+
+    private void MenuSettings_Click(object? sender, RoutedEventArgs e) { }
+    private void MenuAbout_Click(object? sender, RoutedEventArgs e) { }
 }
