@@ -5,7 +5,8 @@
         x:Class="StudyPractice_C7124K_Kiselev.MainWindow"
         Title="Характеристики судна"
         Width="600" Height="600"
-        WindowStartupLocation="CenterScreen">
+        WindowStartupLocation="CenterScreen"
+        Icon="C:\Users\User\source\repos\StudyPractice_C7124K_Kiselev\StudyPractice_C7124K_Kiselev\Assets\app.ico">
 
     <DockPanel Margin="0">
         <Menu DockPanel.Dock="Top" Background="#F0F0F0">
